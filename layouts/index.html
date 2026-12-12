@@ -87,8 +87,8 @@
       href="https://github.com/go-simd/matchlen-wasm"><code>matchlen-wasm</code></a> is a
       proof-of-concept <strong>7th target</strong> &mdash; wasm-SIMD (<code>v128</code>) &mdash;
       callable from browsers and WASI hosts via <code>//go:wasmimport</code>, since the Go compiler
-      does not emit <code>v128</code> from Go source. It is a standalone companion repo, not a
-      go-asmgen package.</p>
+      does not emit <code>v128</code> from Go source. It is a standalone companion repo: go-asmgen
+      emits its WAT, not Plan 9 assembly for the six native targets.</p>
 
     <p class="lead"><a href="https://github.com/go-simd/highway"><code>highway</code></a> is a
       <strong>maintained fork</strong> of <a href="https://github.com/ajroetker/go-highway">ajroetker/go-highway</a>,
